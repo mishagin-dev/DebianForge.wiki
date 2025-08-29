@@ -9,8 +9,6 @@
 
 A comprehensive, all-in-one solution for Debian-based server optimization, security auditing, and system administration. Combines performance tuning, security hardening, and automated reporting in a single, intelligent toolkit.
 
-> **🇷🇺 Русская версия**: [README_ru.md](README_ru.md)
-
 ## ✨ Features
 
 - **System Performance Optimization**: CPU, Memory, Disk, Network tuning
@@ -211,5 +209,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for the Debian community**
-
-*For Russian documentation, see [README_ru.md](README_ru.md)*
