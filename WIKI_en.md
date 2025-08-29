@@ -2,8 +2,6 @@
 
 Complete documentation, guides, and tutorials for DebianForge project.
 
-> **🇷🇺 Русская версия**: [WIKI_ru.md](WIKI_ru.md)
-
 ## 📋 Table of Contents
 
 - [🏗️ Architecture](#️-architecture)
@@ -739,5 +737,3 @@ Contributors are recognized in:
 ---
 
 **Made with ❤️ for the Debian community**
-
-*For Russian documentation, see [WIKI_ru.md](WIKI_ru.md)*
